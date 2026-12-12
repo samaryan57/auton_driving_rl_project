@@ -1,0 +1,9 @@
+mode,N,vs,best_baseline,baseline_mAP,ppo_mAP,gain,target_met,energy_ppo,energy_baseline,energy_ok
+own,1,all 5 baselines,threshold,0.511,0.501 ± 0.001,-1.8% ± 0.3,False,0.098,0.087,False
+own,1,3 proposal baselines,threshold,0.511,0.501 ± 0.001,-1.8% ± 0.3,False,0.098,0.087,False
+own,2,all 5 baselines,threshold,0.511,0.503 ± 0.001,-1.5% ± 0.2,False,0.094,0.077,False
+own,2,3 proposal baselines,threshold,0.511,0.503 ± 0.001,-1.5% ± 0.2,False,0.094,0.077,False
+own,4,all 5 baselines,threshold,0.489,0.486 ± 0.001,-0.7% ± 0.3,False,0.109,0.111,True
+own,4,3 proposal baselines,threshold,0.489,0.486 ± 0.001,-0.7% ± 0.3,False,0.109,0.111,True
+own,8,all 5 baselines,prob_threshold,0.413,0.407 ± 0.002,-1.5% ± 0.5,False,0.32,0.381,True
+own,8,3 proposal baselines,threshold,0.399,0.407 ± 0.002,+2.0% ± 0.5,False,0.32,0.383,True

@@ -1,0 +1,7 @@
+N,regime,ppo_mAP_shifted,ppo_drop,threshold_mAP_shifted,threshold_drop,prob_threshold_mAP_shifted,prob_threshold_drop,always_small_mAP_shifted,always_small_drop,best_baseline_shifted
+4,scale25,0.404,13.7% ± 1.2,0.394,16.5%,0.394,16.5%,0.373,0.0%,threshold (0.394)
+4,dropouts,0.444,5.1% ± 0.1,0.45,4.7%,0.45,4.7%,0.373,0.0%,threshold (0.450)
+4,walking,0.487,-4.0% ± 0.3,0.49,-3.8%,0.49,-3.8%,0.373,0.0%,threshold (0.490)
+8,scale25,0.384,3.5% ± 1.0,0.373,0.0%,0.383,4.9%,0.373,0.0%,prob_threshold (0.383)
+8,dropouts,0.397,0.4% ± 0.6,0.373,0.0%,0.396,1.8%,0.373,0.0%,prob_threshold (0.396)
+8,walking,0.386,3.1% ± 3.0,0.373,0.0%,0.408,-1.3%,0.373,0.0%,prob_threshold (0.408)

@@ -1,0 +1,5 @@
+N,best_baseline,baseline_mAP,ppo_argmax_mAP,gain,target_met,miss_ppo,energy_ppo,energy_baseline
+1,threshold,0.511,0.509 ± 0.001,-0.2% ± 0.1,False,0.045,0.072,0.087
+2,threshold,0.511,0.509 ± 0.001,-0.2% ± 0.1,False,0.046,0.069,0.077
+4,threshold,0.489,0.481 ± 0.005,-1.7% ± 1.1,False,0.092,0.077,0.111
+8,prob_threshold,0.413,0.417 ± 0.001,+1.0% ± 0.2,False,0.038,0.332,0.381
